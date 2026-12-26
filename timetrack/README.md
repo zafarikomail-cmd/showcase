@@ -67,7 +67,50 @@ flowchart LR
 
 ---
 
+## 🔎 Questions you might have
+
+**Who is it for?**
+A team or company that wants to record hours per project.
+
+**Can I use it on a phone?**
+Yes, the layout works on phones and larger screens.
+
+**Can anyone sign up?**
+No. An administrator creates every account.
+
+**Can people see each other's data?**
+Employees see their own. Viewers and admins can see team reports.
+
+**What if someone forgets to stop the timer?**
+It stops automatically after 8 hours.
+
+**Can one installation serve several companies?**
+Not yet. It's one company per installation.
+
+---
+
+## 🎬 A day with TimeTrack
+*An example*
+
+> ☀️ **Morning:** you pick a project, write your task and press **Start**.
+>
+> ☕ **Break:** press **Pause**. Your status shows as paused.
+>
+> 💻 **Back to work:** press **Resume**.
+>
+> 🌙 **Done:** press **Stop**. The session is saved and ready for reports.
+>
+> 😴 **Forgot to stop?** TimeTrack closes the timer after 8 hours.
+
+---
+
 <div align="center">
+
+## ⏳ Every hour has a story
+
+**Want to know more about TimeTrack?**
+
+[![Email me](https://img.shields.io/badge/Email_me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:zafarikomail@gmail.com)
 
 [⬅️ Back to all projects](../README.md)
 
