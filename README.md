@@ -1,19 +1,7 @@
-# Project Name
+# Project Showcase
 
-One sentence about what it does.
+Write-ups and screenshots of things I've built, to learn and for fun.
 
-## The Problem
-
-## Who Uses It
-
-## Features
-- 
-
-## Screenshots
-![Main screen](screenshots/main.png)
-
-## My Part
-
-## Tools Used
-
-*The source code is private.*
+| Project | What it does |
+|---|---|
+| [TimeTrack](timetrack/) | Tracks a team's working hours across projects |
