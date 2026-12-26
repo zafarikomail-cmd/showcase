@@ -39,14 +39,20 @@ flowchart LR
 | 📤 **Export** | Excel, CSV and print, matching the filters on screen |
 | 🔔 **Notifications** | Admins can send messages inside the app |
 
-## 👥 Who can do what
+## 👥 Four roles
 
-| | Viewer | Employee | Admin |
-|---|:---:|:---:|:---:|
-| Track own time | ❌ | ✅ | ✅ |
-| See team-wide reports | ✅ | ❌ | ✅ |
-| Export reports | ✅ | ✅ own | ✅ |
-| Manage projects and users | ❌ | ❌ | ✅ |
+- 👑 **Super Admin:** the one owner account. It can do everything, including promoting and demoting admins.
+- 🛡️ **Admin:** manages projects and users, and sees team reports.
+- 🙋 **Employee:** tracks their own time and sees their own reports.
+- 👁️ **Viewer (visitor):** sees team dashboards and reports, read-only.
+
+| | Viewer | Employee | Admin | Super Admin |
+|---|:---:|:---:|:---:|:---:|
+| Track own time | ❌ | ✅ | ✅ | ✅ |
+| See team-wide reports | ✅ | ❌ | ✅ | ✅ |
+| Export reports | ✅ | ✅ own | ✅ | ✅ |
+| Manage projects and users | ❌ | ❌ | ✅ | ✅ |
+| Promote or demote admins | ❌ | ❌ | ❌ | ✅ |
 
 ## 📸 Screenshots
 
