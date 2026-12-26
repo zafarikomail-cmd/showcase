@@ -1,33 +1,68 @@
+<div align="center">
+
 # ⏱️ TimeTrack
 
-A web app that records and reports how a team spends its working hours across projects. Real people use it.
+### Know where the team's hours go
 
-## The Problem
-Teams need to know how many hours go into each project, and who is working on what.
+![In use](https://img.shields.io/badge/status-in%20real%20use-16a34a?style=for-the-badge)
+![Source](https://img.shields.io/badge/source-private-64748b?style=for-the-badge)
 
-## Features
-- Start, pause, resume and stop a timer, with a task description
-- See who is online and working, updated live
-- Dashboard and reports with filters and charts
-- Export to Excel, CSV or print
-- Accounts created by an administrator, with no public signup
-- Different access for different roles, including a read-only Viewer
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
+![Cloudflare Pages](https://img.shields.io/badge/Cloudflare%20Pages-F38020?style=flat-square&logo=cloudflare&logoColor=white)
 
-## Screenshots
+<img src="screenshots/time-tracker.png" alt="Time tracker screen" width="90%">
 
-### Login
-![Login](screenshots/login.png)
+</div>
 
-### Time tracker
-![Time tracker](screenshots/time-tracker.png)
+---
 
-### Report filters
-![Report filters](screenshots/reports-filters.png)
+## 💡 Why it exists
+A team needs to know **who is working on what** and **how many hours each project takes**. TimeTrack records that with a simple timer and turns it into reports. Real people use it.
+
+## ⚙️ How it works
+
+```mermaid
+flowchart LR
+    A[Pick a project] --> B[Describe the task] --> C[Start the timer] --> D[Stop] --> E[Dashboard and reports]
+```
+
+## ✨ Highlights
+
+| | |
+|---|---|
+| ⏯️ **Simple timer** | Start, pause, resume and stop, with a task description required |
+| 🟢 **Live team status** | See who is online and who is working, paused or not working |
+| 🛟 **Recovery** | If a tab closes, the timer can be resumed or stopped on the next visit |
+| 🌙 **Auto-stop** | A forgotten timer stops after 8 hours |
+| 📊 **Reports** | Charts, search and date filters |
+| 📤 **Export** | Excel, CSV and print, matching the filters on screen |
+| 🔔 **Notifications** | Admins can send messages inside the app |
+
+## 👥 Who can do what
+
+| | Viewer | Employee | Admin |
+|---|:---:|:---:|:---:|
+| Track own time | ❌ | ✅ | ✅ |
+| See team-wide reports | ✅ | ❌ | ✅ |
+| Export reports | ✅ | ✅ own | ✅ |
+| Manage projects and users | ❌ | ❌ | ✅ |
+
+## 📸 Screenshots
 
 ### Viewer dashboard
-![Viewer dashboard](screenshots/viewer-dashboard.png)
+<img src="screenshots/viewer-dashboard.png" alt="Viewer dashboard" width="90%">
 
-## Tools Used
-HTML, CSS, JavaScript, Supabase, Cloudflare Pages
+### Report filters
+<img src="screenshots/reports-filters.png" alt="Report filters" width="90%">
 
-*The source code is private.*
+### Login
+<img src="screenshots/login.png" alt="Login screen" width="90%">
+
+---
+
+<div align="center">
+
+[⬅️ Back to all projects](../README.md)
+
+</div>
